@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <div class="box-cadastro">
+        <form action="">
+            <fieldset id="fild">
+                <legend id="legenda">Formulário</legend>
+                <div class="campos-informacoes-login">
+                    <label for="nome">Nome Completo</label>
+                    <br>
+                    <input type="text" name="nome" id="nome">
+                    <br><br>
+                    <label for="senha">Senha</label>
+                    <br>
+                    <input type="password" name="senha" id="senha">
+                    <br>
+                </div>
+                <div class="outras-informacoes">
+                    <p>Genêro:</p>
+                    <input type="radio" name="genero" id="feminino" value="feminino">
+                    <label for="feminino">Feminino</label>
+                    <br>
+                    <input type="radio" name="genero" id="masculino" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <br><br><br>
+                    <label for="data-nascimento"><b>Data Nascimento:</b></label>
+                    <input type="date" name="data-nascimento" id="data-nascimento">
+                </div>
+                <br>
+                <button id="botao-cadastro">Cadastrar</button>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>

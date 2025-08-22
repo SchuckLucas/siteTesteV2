@@ -1,0 +1,35 @@
+body{
+    background-image: linear-gradient(to right, blue, rgb(0, 0, 100));
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box-login{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.box-login > input{
+    padding: 15px;
+    outline: none;
+            
+}
+
+.box-login > button{
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background-color: blue;
+    cursor: pointer;
+    color: white;
+}
+
+.box-login > button:hover{
+    background-color: rgb(0, 55, 255);
+}
